@@ -1,0 +1,22 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; color: #1c2024; background: #f6f7f9; }
+header { display: flex; gap: 24px; align-items: center; padding: 12px 24px; background: #fff; border-bottom: 1px solid #e3e5e8; flex-wrap: wrap; }
+nav { display: flex; gap: 8px; }
+main { max-width: 960px; margin: 0 auto; padding: 24px; }
+button { padding: 8px 14px; border: 1px solid #cfd3d8; background: #fff; border-radius: 6px; cursor: pointer; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #eceef0; }
+tbody tr { cursor: pointer; }
+tbody tr:hover { background: #f2f6ff; }
+.card { background: #fff; border: 1px solid #e3e5e8; border-radius: 8px; padding: 20px; margin-bottom: 16px; }
+.big { display: flex; flex-direction: column; gap: 4px; max-width: 220px; }
+.big strong { font-size: 40px; }
+.error { color: #b42318; }
+.muted { color: #6b7280; }
+.notes { list-style: none; padding: 0; }
+.notes li { background: #fff; border: 1px solid #e3e5e8; border-radius: 6px; padding: 10px 12px; margin-bottom: 8px; }
+.notes p { margin: 0 0 4px; min-height: 1em; }
+form textarea { display: block; width: 100%; min-height: 80px; margin: 8px 0; padding: 8px; }
+.enquiry { display: grid; gap: 10px; max-width: 420px; }
+.enquiry input, .enquiry select { padding: 8px; }
+blockquote { margin: 12px 0; padding: 10px 14px; background: #fff; border-left: 3px solid #cfd3d8; }
